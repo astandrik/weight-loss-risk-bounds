@@ -16,3 +16,14 @@ keywords:
   - interval uncertainty
   - mouse ageing
   - Lean 4
+doi: "10.5281/zenodo.25564461"
+references:
+  - type: article
+    title: "Can a weight-loss score match mortality across treatment groups?"
+    authors:
+      - family-names: Standrik
+        given-names: Anton
+        orcid: "https://orcid.org/0009-0004-3091-4951"
+    year: 2026
+    doi: "10.83249/nx86-sc24"
+    url: "https://www.alphaxiv.org/abs/2612.weight-loss-risk-bounds"

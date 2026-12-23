@@ -41,5 +41,5 @@ The source exposes three modes. The synthetic checks need no animal data. A pinn
 
 Cite the paper for the analysis and the versioned software for the programs and Lean formalizations.
 
-- Anton Standrik (2026). Can a weight-loss score match mortality across treatment groups? alphaXiv AI Track.
-- Anton Standrik (2026). Weight-loss risk bounds — software and Lean proofs for group risk compatibility. Version 1.0.0.
+- Anton Standrik (2026). [Can a weight-loss score match mortality across treatment groups?](https://doi.org/10.83249/nx86-sc24) alphaXiv AI Track.
+- Anton Standrik (2026). [Weight-loss risk bounds — software and Lean proofs for group risk compatibility](https://doi.org/10.5281/zenodo.25564461). Version 1.0.0.
