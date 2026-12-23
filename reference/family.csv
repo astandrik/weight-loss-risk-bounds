@@ -1,0 +1,7 @@
+category,target,n,measured,rounding,observed_survivors,with_both
+single,all,6,6,5,4,2
+single,above10,6,6,5,4,2
+mixed,all,3,3,2,3,2
+mixed,above10,3,3,2,3,2
+other,all,64,5,0,3,0
+other,above10,6,3,0,2,0

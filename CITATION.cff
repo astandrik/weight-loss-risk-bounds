@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Cite the paper for the method and this version of the software for the implementation and formalizations."
+type: software
+title: "Weight-loss risk bounds — software and Lean proofs for group risk compatibility"
+authors:
+  - family-names: Standrik
+    given-names: Anton
+    orcid: "https://orcid.org/0009-0004-3091-4951"
+version: "1.0.0"
+date-released: "2026-12-23"
+repository-code: "https://github.com/astandrik/weight-loss-risk-bounds"
+license: MIT
+keywords:
+  - biostatistics
+  - isotonic regression
+  - interval uncertainty
+  - mouse ageing
+  - Lean 4

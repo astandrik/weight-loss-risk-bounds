@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.xlsx
+*.xls
+*.zip
+*.olean
+*.olean.*
+*.ilean
+*.ir
+input/
+results/
+scratch/
+.DS_Store
+.env
+.env.*

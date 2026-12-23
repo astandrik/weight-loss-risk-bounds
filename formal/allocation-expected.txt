@@ -1,0 +1,16 @@
+@criterion : Criterion
+def Summaries.Criterion : Prop :=
+∀ {I K A : Type} (D : Model I K A) (b e c f : Rat),
+  0 ≤ b → 0 ≤ e → 0 ≤ c → 0 ≤ f → b + e = c + f → b + e ≤ 1 → b ≠ c → (region D b e = region D c f ↔ across D ∧ along D)
+'Summaries.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+@formula : Formula
+def Summaries.Formula : Prop :=
+∀ {I K A : Type} (D : Model I K A),
+  across D → along D → ∀ (b e : Rat), 0 ≤ b → 0 ≤ e → region D b e = split D (min 1 (b + e))
+'Summaries.formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+tieDiff : region (pair true) 1 0 highFirst ∧ ¬region (pair true) 0 1 highFirst
+'Summaries.tieDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+columnDiff : region (pair false) 0 1 highFirst ∧ ¬region (pair false) 1 0 highFirst
+'Summaries.columnDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+saturation : ¬along (pair false) ∧ region (pair false) 0 1 = region (pair false) 1 1
+'Summaries.saturation' depends on axioms: [propext, Classical.choice, Quot.sound]

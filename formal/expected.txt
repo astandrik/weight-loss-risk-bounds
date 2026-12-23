@@ -1,0 +1,10 @@
+region : Target
+def RiskRegion.Target : Prop :=
+∀ (A X : Type) (as_ : List A) (xs : List X),
+  (∀ (a : A), a ∈ as_) →
+    (∀ (x : X), x ∈ xs) →
+      ∀ (M : Means A X) (R : X → X → Prop),
+        (∀ (x : X), R x x) →
+          (∀ (x y z : X), R x y → R y z → R x z) →
+            ∀ (b e : Rat), 0 ≤ b → b ≤ 1 → 0 ≤ e → ∀ (p : A → Rat), achievable M R b e p ↔ parts M R b e p
+'RiskRegion.region' depends on axioms: [propext, Classical.choice, Quot.sound]

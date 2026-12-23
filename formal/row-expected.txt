@@ -1,0 +1,12 @@
+compatible : RowTarget
+def Prediction.RowTarget : Prop :=
+∀ (I A : Type) (q : Design I A) (rows : List I), (∀ (i : I), i ∈ rows) → Assumptions q → (Realizable q ↔ Constraints q)
+'Prediction.compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+absent_arm : Constraints nonmetric ∧ ¬Realizable nonmetric
+'Prediction.absent_arm' depends on axioms: [propext, Classical.choice, Quot.sound]
+forced_tie : (∀ (i j : Bool),
+    singletons.u i ≤ singletons.l j → singletons.v i ≤ singletons.v j + singletons.B i j + singletons.e) ∧
+  ¬Realizable singletons
+'Prediction.forced_tie' depends on axioms: [propext, Classical.choice, Quot.sound]
+split_tie : Realizable free
+'Prediction.split_tie' depends on axioms: [propext, Classical.choice, Quot.sound]
